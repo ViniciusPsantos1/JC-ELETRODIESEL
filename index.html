@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="JC ELETRODIESEL - Oficina mecânica diesel especializada em injeção diesel, bombas injetoras, diagnóstico com scanner e manutenção de frotas em Salvador, BA. 14 anos de excelência e tecnologia.">
+    <meta name="keywords"
+        content="Oficina mecânica diesel em Salvador, Reparo de bomba injetora em Salvador, Diagnóstico scanner diesel, Bicos injetores, Manutenção de frota diesel, Turbinas diesel">
+    <meta name="author" content="JC Eletrodiesel">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (Facebook / LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="JC ELETRODIESEL | 14 Anos de Precisão e Tecnologia em Sistemas Diesel">
+    <meta property="og:description"
+        content="Oficina mecânica diesel especializada em bombas injetoras, diagnóstico scanner e frotas. Laboratório próprio de última geração.">
+    <meta property="og:image" content="./assets/images/logo.jpg">
+    <meta property="og:url" content="https://jceletrodiesel.com.br">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JC ELETRODIESEL | 14 Anos de Precisão e Tecnologia">
+    <meta name="twitter:description"
+        content="Especialistas em injeção diesel e frotas comerciais. Equipamentos eletrônicos avançados e rapidez de entrega.">
+    <meta name="twitter:image" content="./assets/images/logo.jpg">
+
+    <title>JC ELETRODIESEL | 14 Anos de Precisão e Tecnologia em Sistemas Diesel</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="icon" type="image/png" href="./assets/images/logo.jpg">
+
+    <!-- Schema.org JSON-LD Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "JC Eletrodiesel",
+      "image": "assets/images/logo.jpg",
+      "description": "Oficina mecânica diesel especializada em bombas injetoras, bicos injetores, diagnóstico computadorizado com scanner e frotas comerciais. 14 anos de mercado.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Estrada do cobre 12, conjunto pirajá",
+        "addressLocality": "Salvador",
+        "addressRegion": "BA",
+        "postalCode": "41290-000",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -12.9234,
+        "longitude": -38.4552
+      },
+      "telephone": "+5571987413376",
+      "priceRange": "$$",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Header / Barra de Navegação -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo-area">
+                <img src="./assets/images/logo.jpg" alt="JC Eletrodiesel Logo" class="brand-logo">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#historia" class="nav-link">Nossa História</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#frotistas" class="nav-link">Frotistas (B2B)</a>
+                <a href="#faq" class="nav-link">Dúvidas Frequentes</a>
+                <a href="#contato" class="btn btn-secondary nav-cta">Orçamento Rápido</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- WhatsApp Flutuante -->
+    <a href="https://wa.me/5571987413376?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20ve%C3%ADculo%20diesel."
+        class="whatsapp-floating" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+            <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.863-9.755.002-2.61-1.01-5.063-2.85-6.907C16.645 2.1 14.2 1.082 12.008 1.082c-5.443 0-9.87 4.373-9.873 9.758-.001 1.767.485 3.494 1.408 5.051l-1.015 3.703 3.823-1.002l-.704.462zm11.387-5.464c-.34-.17-2.01-1.002-2.32-1.116-.312-.115-.539-.17-.767.17-.227.34-.879 1.116-1.077 1.343-.199.227-.398.256-.738.086-1.07-.535-1.782-.993-2.484-2.193-.186-.318-.186-.59-.016-.76.153-.153.34-.397.51-.595.17-.198.227-.34.34-.567.113-.227.056-.425-.028-.595-.085-.17-.767-1.87-.992-2.438-.22-.533-.443-.46-.607-.468-.157-.008-.34-.01-.523-.01-.18 0-.476.067-.726.34-.25.272-.953.94-.953 2.293s.988 2.658 1.124 2.842c.136.184 1.944 3.01 4.78 4.127.675.266 1.2.425 1.609.556.68.214 1.298.184 1.787.11.545-.08 2.01-.83 2.293-1.637.283-.807.283-1.498.199-1.638-.085-.14-.312-.225-.653-.395z" />
+        </svg>
+        <span>Suporte Rápido</span>
+    </a>
+
+    <!-- Seção Início / Hero Section -->
+    <section id="inicio" class="hero-section"
+        style="background-image: linear-gradient(135deg, rgba(11, 14, 23, 0.95) 30%, rgba(11, 14, 23, 0.7) 100%), url('./assets/images/bancada-bomba-real.jpg');">
+        <div class="container hero-container-inner">
+            <div class="hero-content">
+                <span class="badge">
+                    <span class="dot"></span>
+                    Desde 2012 • 14 Anos de Tradição
+                </span>
+
+                <h1 class="hero-title">
+                    JC ELETRODIESEL:<br>
+                    <span class="text-gradient">14 anos de precisão e tecnologia</span> em sistemas diesel
+                </h1>
+
+                <p class="hero-subtitle">
+                    De diagnósticos eletrônicos complexos a reparos avançados de injeção em laboratório próprio.
+                    Agilidade real para seu utilitário ou frota comercial rodar com máxima eficiência e sem downtime.
+                </p>
+
+                <!-- Diferenciais Rápidos -->
+                <div class="hero-features">
+                    <div class="hero-feature-item">
+                        <span class="feature-icon">🛡️</span>
+                        <span>Honestidade & Transparência</span>
+                    </div>
+                    <div class="hero-feature-item">
+                        <span class="feature-icon">🔬</span>
+                        <span>Laboratórios de Última Geração</span>
+                    </div>
+                    <div class="hero-feature-item">
+                        <span class="feature-icon">⚡</span>
+                        <span>Rapidez e Agilidade</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#contato" class="btn btn-primary">Solicitar Orçamento de Frota</a>
+                    <a href="https://wa.me/5571987413376?text=Ol%C3%A1!%20Preciso%20de%20um%20diagn%C3%B3stico%20urgente%20no%20meu%20ve%C3%ADculo."
+                        class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path
+                                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.863-9.755.002-2.61-1.01-5.063-2.85-6.907C16.645 2.1 14.2 1.082 12.008 1.082c-5.443 0-9.87 4.373-9.873 9.758-.001 1.767.485 3.494 1.408 5.051l-1.015 3.703 3.823-1.002l-.704.462zm11.387-5.464c-.34-.17-2.01-1.002-2.32-1.116-.312-.115-.539-.17-.767.17-.227.34-.879 1.116-1.077 1.343-.199.227-.398.256-.738.086-1.07-.535-1.782-.993-2.484-2.193-.186-.318-.186-.59-.016-.76.153-.153.34-.397.51-.595.17-.198.227-.34.34-.567.113-.227.056-.425-.028-.595-.085-.17-.767-1.87-.992-2.438-.22-.533-.443-.46-.607-.468-.157-.008-.34-.01-.523-.01-.18 0-.476.067-.726.34-.25.272-.953.94-.953 2.293s.988 2.658 1.124 2.842c.136.184 1.944 3.01 4.78 4.127.675.266 1.2.425 1.609.556.68.214 1.298.184 1.787.11.545-.08 2.01-.83 2.293-1.637.283-.807.283-1.498.199-1.638-.085-.14-.312-.225-.653-.395z" />
+                        </svg>
+                        Falar com Especialista
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image-pane">
+                <div class="badge-floating">
+                    <h3>7</h3>
+                    <p>Funcionários Especialistas</p>
+                </div>
+                <img src="./assets/images/bancada-bomba-real.jpg"
+                    alt="Técnico operando bancada de teste de bomba injetora JC Eletrodiesel" class="hero-main-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Slider de Marcas Atendidas (Efeito Infinito) -->
+    <section class="brands-section">
+        <div class="container">
+            <h2 class="section-subtitle text-center">Especialistas Multimarcas</h2>
+            <div class="brands-wrapper">
+                <div class="brands-track">
+                    <!-- Iteração 1 -->
+                    <div class="brand-slide">MERCEDES-BENZ</div>
+                    <div class="brand-slide">VOLVO</div>
+                    <div class="brand-slide">SCANIA</div>
+                    <div class="brand-slide">IVECO</div>
+                    <div class="brand-slide">VOLKSWAGEN</div>
+                    <div class="brand-slide">MAN</div>
+                    <div class="brand-slide">FORD DIESEL</div>
+                    <div class="brand-slide">CUMMINS</div>
+                    <div class="brand-slide">BOSCH</div>
+                    <div class="brand-slide">DELPHI</div>
+                    <div class="brand-slide">DENSO</div>
+
+                    <!-- Iteração 2 (Duplicado para efeito infinito) -->
+                    <div class="brand-slide">MERCEDES-BENZ</div>
+                    <div class="brand-slide">VOLVO</div>
+                    <div class="brand-slide">SCANIA</div>
+                    <div class="brand-slide">IVECO</div>
+                    <div class="brand-slide">VOLKSWAGEN</div>
+                    <div class="brand-slide">MAN</div>
+                    <div class="brand-slide">FORD DIESEL</div>
+                    <div class="brand-slide">CUMMINS</div>
+                    <div class="brand-slide">BOSCH</div>
+                    <div class="brand-slide">DELPHI</div>
+                    <div class="brand-slide">DENSO</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Nossa História (Storytelling & Confiança) -->
+    <section id="historia" class="history-section">
+        <div class="container">
+            <div class="grid-2">
+                <div class="history-image">
+                    <img src="./assets/images/tecnico-bancada-computadorizada.jpg"
+                        alt="Técnico JC Eletrodiesel na bancada computadorizada de injeção Common Rail"
+                        class="img-rounded">
+                    <div class="stats-card">
+                        <span class="stat-number">14</span>
+                        <span class="stat-text">Anos de evolução constante, honestidade e precisão mecânica.</span>
+                    </div>
+                </div>
+                <div class="history-content">
+                    <span class="section-tag">Nossa História</span>
+                    <h2 class="section-title">De uma mesa cedida a um laboratório de última geração</h2>
+                    <p class="history-text">
+                        Toda grande trajetória começa com um voto de confiança e muito trabalho. Em
+                        <strong>2012</strong>, a JC Eletrodiesel dava seus primeiros passos: sem grandes galpões,
+                        operando com dedicação a partir de apenas uma mesa de computador em um espaço cedido. Mas o
+                        compromisso inicial era inegociável: a <strong>honestidade técnica absoluta</strong>.
+                    </p>
+                    <p class="history-text">
+                        Ano após ano, cada bomba injetora regulada com precisão máxima e cada diagnóstico complexo
+                        resolvido corretamente trouxeram novos parceiros. Nosso crescimento foi orgânico e merecido.
+                    </p>
+                    <p class="history-text">
+                        Hoje, orgulhamo-nos de possuir uma estrutura robusta com <strong>7 funcionários
+                            especialistas</strong> altamente treinados, escritório administrativo estruturado,
+                        almoxarifado próprio com amplo estoque de peças originais e <strong>laboratórios de testes de
+                            última geração</strong> equipados com bancadas eletrônicas computadorizadas de alta
+                        precisão.
+                    </p>
+                    <div class="history-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">✓</span>
+                            <span>Estrutura com 7 mecânicos e técnicos focados</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">✓</span>
+                            <span>Laboratórios próprios computadorizados (sem terceirização)</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">✓</span>
+                            <span>Almoxarifado completo com peças originais a pronta entrega</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços (Tabs Interativas & Detalhamento Técnico) -->
+    <section id="servicos" class="services-section">
+        <div class="container">
+            <div class="text-center max-w-700">
+                <span class="section-tag">Serviços Especializados</span>
+                <h2 class="section-title">Engenharia e tecnologia aplicadas à motorização diesel</h2>
+                <p class="section-subtitle">
+                    Atendimento de alto padrão com tecnologia de ponta para garantir eficiência, economia de combustível
+                    e máxima durabilidade dos componentes.
+                </p>
+            </div>
+
+            <!-- Tabs de Navegação dos Serviços -->
+            <div class="services-tabs">
+                <button class="tab-btn active" data-tab="injecao">
+                    <span class="tab-icon">⚙️</span>
+                    <span>Sistemas de Injeção</span>
+                </button>
+                <button class="tab-btn" data-tab="scanner">
+                    <span class="tab-icon">💻</span>
+                    <span>Diagnóstico com Scanner</span>
+                </button>
+                <button class="tab-btn" data-tab="turbinas">
+                    <span class="tab-icon">🌀</span>
+                    <span>Turbinas e Geral</span>
+                </button>
+                <button class="tab-btn" data-tab="preventiva">
+                    <span class="tab-icon">📅</span>
+                    <span>Manutenção Preventiva</span>
+                </button>
+            </div>
+
+            <!-- Conteúdo das Tabs -->
+            <div class="tab-content-wrapper">
+
+                <!-- Tab: Sistemas de Injeção -->
+                <div class="tab-pane active" id="injecao">
+                    <div class="grid-2">
+                        <div class="pane-text">
+                            <h3>Reparo e Calibração de Sistemas de Injeção Diesel</h3>
+                            <p class="lead-text">Bombas injetoras (mecânicas e eletrônicas) e bicos injetores (Common
+                                Rail) testados nos padrões dos fabricantes.</p>
+                            <p>Utilizamos bancadas de teste eletrônicas computadorizadas para avaliar o fluxo de
+                                combustível, tempo de resposta e pulverização de bicos Bosch, Denso, Delphi e
+                                Caterpillar. Garantimos o ajuste exato para que seu motor alcance a potência nominal com
+                                o menor consumo de combustível possível.</p>
+
+                            <div class="seo-badges">
+                                <span class="seo-badge">Reparo de bomba injetora</span>
+                                <span class="seo-badge">Bicos Common Rail</span>
+                                <span class="seo-badge">Calibragem de bicos diesel</span>
+                            </div>
+
+                            <div class="sintomas-box">
+                                <h4>⚠️ Sintomas de Falha na Injeção:</h4>
+                                <ul>
+                                    <li>Fumaça preta ou branca em excesso no escapamento</li>
+                                    <li>Dificuldade para dar partida com o motor quente ou frio</li>
+                                    <li>Perda repentina de potência sob carga (subidas)</li>
+                                    <li>Aumento expressivo no consumo de combustível</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pane-image">
+                            <img src="./assets/images/bancada-bomba-real.jpg"
+                                alt="Bancada de calibração de bomba injetora em funcionamento na JC Eletrodiesel"
+                                class="img-rounded">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab: Scanner Diesel -->
+                <div class="tab-pane" id="scanner">
+                    <div class="grid-2">
+                        <div class="pane-text">
+                            <h3>Diagnóstico Eletrônico Avançado com Scanner Diesel</h3>
+                            <p class="lead-text">O único meio técnico confiável capaz de identificar falhas complexas em
+                                sistemas de injeção digital moderna.</p>
+                            <p>Os motores diesel eletrônicos modernos possuem sensores que monitoram tudo, desde a
+                                pressão do turbo até o sistema de pós-tratamento de gases (Arla 32, DPF). Nosso
+                                diagnóstico avançado com scanner de categoria industrial varre a central eletrônica
+                                (ECU) para mapear falhas históricas e ativas, evitando trocas desnecessárias de peças (o
+                                famoso "achismo").</p>
+
+                            <div class="seo-badges">
+                                <span class="seo-badge">Diagnóstico scanner diesel</span>
+                                <span class="seo-badge">Diagnóstico eletrônico diesel</span>
+                                <span class="seo-badge">Apagar falhas ECU diesel</span>
+                            </div>
+
+                            <div class="sintomas-box">
+                                <h4>🔍 Por que o scanner é vital?</h4>
+                                <ul>
+                                    <li>Mapeamento preciso de falhas intermitentes (que acendem e apagam a luz do
+                                        painel)</li>
+                                    <li>Leitura em tempo real dos parâmetros de injeção e pressão da linha de alta
+                                        pressão</li>
+                                    <li>Teste de compressão relativa dos cilindros via software</li>
+                                    <li>Economia de tempo e dinheiro ao diagnosticar diretamente o componente avariado
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pane-image">
+                            <img src="./assets/images/scanner-delphi-vw.jpg"
+                                alt="Técnico realizando diagnóstico eletrônico com Scanner Delphi DCM3.7 em veículo diesel"
+                                class="img-rounded">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab: Turbinas & Geral -->
+                <div class="tab-pane" id="turbinas">
+                    <div class="grid-2">
+                        <div class="pane-text">
+                            <h3>Turbinas e Manutenção Geral Mecânica</h3>
+                            <p class="lead-text">Foco absoluto em performance do motor, torque em baixas rotações e
+                                redução de emissões.</p>
+                            <p>Realizamos a manutenção corretiva e preventiva de turbocompressores, incluindo avaliação
+                                de folga de eixo, vazamentos de óleo lubrificante e substituição do conjunto rotativo.
+                                Além de turbinas, executamos serviços de regulagem de válvulas, substituição de filtros
+                                de combustível e lubrificante, e sistemas periféricos do motor.</p>
+
+                            <div class="seo-badges">
+                                <span class="seo-badge">Manutenção de turbina diesel</span>
+                                <span class="seo-badge">Performance motor diesel</span>
+                                <span class="seo-badge">Oficina mecânica diesel</span>
+                            </div>
+
+                            <div class="sintomas-box">
+                                <h4>⚠️ Sintomas de Falha na Turbina:</h4>
+                                <ul>
+                                    <li>Assobio metálico agudo ao acelerar (chiado de ar)</li>
+                                    <li>Consumo excessivo de óleo lubrificante do motor</li>
+                                    <li>Fumaça azulada constante saindo pelo escapamento</li>
+                                    <li>Perda brusca de torque sob aceleração rápida</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pane-image">
+                            <img src="./assets/images/scanner-rds-toyota-parametros.jpg"
+                                alt="Leitura de parâmetros em tempo real com scanner diesel em Toyota Hilux"
+                                class="img-rounded">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab: Manutenção Preventiva -->
+                <div class="tab-pane" id="preventiva">
+                    <div class="grid-2">
+                        <div class="pane-text">
+                            <h3>Plano de Manutenção Preventiva Inteligente</h3>
+                            <p class="lead-text">Evite quebras catastróficas na estrada e diminua o downtime logístico
+                                em até 40%.</p>
+                            <p>Consiste em cronogramas programados de revisões para analisar a saturação de filtros,
+                                qualidade do óleo lubrificante, estanqueidade do sistema de combustível e integridade
+                                dos bicos injetores. Investir em prevenção custa até 5 vezes menos do que um resgate
+                                emergencial na rodovia com motor fundido.</p>
+
+                            <div class="seo-badges">
+                                <span class="seo-badge">Revisão preventiva diesel</span>
+                                <span class="seo-badge">Plano de manutenção preventiva</span>
+                                <span class="seo-badge">Redução de quebras caminhão</span>
+                            </div>
+
+                            <div class="sintomas-box">
+                                <h4>📈 Benefícios da Manutenção Programada:</h4>
+                                <ul>
+                                    <li>Redução drástica de tempo de parada inesperada (Downtime)</li>
+                                    <li>Aumento imediato de economia de combustível (motores calibrados consomem menos)
+                                    </li>
+                                    <li>Preservação do valor de revenda do veículo utilitário ou caminhão</li>
+                                    <li>Segurança operacional para seus motoristas e colaboradores nas estradas</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pane-image">
+                            <img src="./assets/images/scanner-delphi-sem-falhas.jpg"
+                                alt="Scanner confirmando zero falhas após manutenção preventiva — JC Eletrodiesel"
+                                class="img-rounded">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Exclusiva para Frotistas (B2B) -->
+    <section id="frotistas" class="fleet-section">
+        <div class="container">
+            <div class="grid-2 align-center">
+                <div class="fleet-content">
+                    <span class="section-tag B2B">Área de Frotistas (B2B)</span>
+                    <h2 class="section-title">Parceria estratégica focada em eficiência logística</h2>
+                    <p class="lead-text">
+                        Nós entendemos que veículo parado é sinônimo de prejuízo e quebra de contratos. A JC
+                        Eletrodiesel oferece estrutura dedicada para gestores de frotas comerciais.
+                    </p>
+                    <p>
+                        Trabalhamos com vans, caminhões leves e pesados, tratores e máquinas agrícolas, oferecendo
+                        atendimento diferenciado para que sua empresa mantenha a operação rodando sem gargalos
+                        operacionais.
+                    </p>
+
+                    <!-- Benefícios B2B Cards -->
+                    <div class="fleet-grid-cards">
+                        <div class="fleet-card">
+                            <span class="fleet-card-icon">⚡</span>
+                            <h4>Prazos Reduzidos</h4>
+                            <p>Laboratório próprio computadorizado que elimina intermediários e reduz o tempo de reparo
+                                de injeção pela metade.</p>
+                        </div>
+                        <div class="fleet-card">
+                            <span class="fleet-card-icon">🚚</span>
+                            <h4>Atendimento Simultâneo</h4>
+                            <p>Amplo espaço físico operacional e equipe técnica dimensionada para reparar múltiplos
+                                veículos de uma vez só.</p>
+                        </div>
+                        <div class="fleet-card">
+                            <span class="fleet-card-icon">📄</span>
+                            <h4>Faturamento Especial</h4>
+                            <p>Condições comerciais exclusivas para empresas, emissão de relatórios de diagnóstico e
+                                notas fiscais unificadas.</p>
+                        </div>
+                        <div class="fleet-card">
+                            <span class="fleet-card-icon">🛡️</span>
+                            <h4>Peças Genuínas</h4>
+                            <p>Garantia de aplicação de componentes originais homologados Bosch, Denso, Delphi e
+                                Stanadyne.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calculadora de Downtime Interativa -->
+                <div class="calculator-container">
+                    <div class="calc-header">
+                        <h3>Simulador de Custo de Parada (Downtime)</h3>
+                        <p>Descubra o impacto financeiro de frotas paradas por falhas de manutenção</p>
+                    </div>
+                    <div class="calc-body">
+                        <div class="form-group">
+                            <label for="numVeiculos">Número de veículos na frota:</label>
+                            <input type="number" id="numVeiculos" value="5" min="1" max="500">
+                        </div>
+                        <div class="form-group">
+                            <label for="faturamentoDiario">Faturamento médio diário por veículo (R$):</label>
+                            <input type="number" id="faturamentoDiario" value="1200" min="100" max="10000">
+                        </div>
+                        <div class="form-group">
+                            <label for="diasParados">Dias médios de oficina por corretiva (sem preventivas):</label>
+                            <input type="number" id="diasParados" value="4" min="1" max="30">
+                        </div>
+
+                        <div class="calc-results">
+                            <div class="result-box loss">
+                                <span class="result-label">Prejuízo por Parada Sem Preventiva</span>
+                                <span class="result-val" id="lossValue">R$ 24.000,00</span>
+                            </div>
+                            <div class="result-box savings">
+                                <span class="result-label">Economia Projetada com Plano JC (-40% Tempo)</span>
+                                <span class="result-val text-green" id="savingsValue">R$ 9.600,00</span>
+                            </div>
+                        </div>
+
+                        <p class="calc-disclaimer">*Estimativa baseada em métricas médias de logística nacional. O plano
+                            de manutenção preventiva da JC Eletrodiesel reduz o downtime e preserva sua receita
+                            operacional.</p>
+
+                        <a href="#contato" class="btn btn-secondary btn-full text-center">Falar com Gerente de
+                            Frotas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Prova Social e Transparência -->
+    <section class="transparency-section">
+        <div class="container">
+            <div class="text-center max-w-700">
+                <span class="section-tag">Transparência Real</span>
+                <h2 class="section-title">Infraestrutura e precisão que você pode ver</h2>
+                <p class="section-subtitle">
+                    Evitamos fotos genéricas de bancos de imagens. Acreditamos na transparência e mostramos a nossa
+                    estrutura real, equipada para a mais alta exigência técnica diesel.
+                </p>
+            </div>
+
+            <!-- Grid de Fotos da Oficina -->
+            <div class="photo-gallery">
+                <div class="gallery-item">
+                    <img src="./assets/images/tecnico-bancada-computadorizada.jpg"
+                        alt="Laboratório de Testes de Bicos Injetores JC" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Bancada Common Rail</h4>
+                        <p>Calibração computadorizada de bicos injetores</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/images/bancada-bomba-real.jpg"
+                        alt="Técnico calibrando bomba injetora mecânica na bancada JC Eletrodiesel" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Calibração de Bomba Injetora</h4>
+                        <p>Teste em bancada própria — sem terceirização</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/images/scanner-delphi-vw.jpg"
+                        alt="Scanner Delphi DCM3.7 em diagnóstico de veículo VW diesel" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Scanner Delphi em Ação</h4>
+                        <p>Leitura de parâmetros de injeção em tempo real</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/images/scanner-delphi-sem-falhas.jpg"
+                        alt="Scanner confirmando zero falhas após serviço JC Eletrodiesel" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Zero Falhas Detectadas</h4>
+                        <p>Resultado final após diagnóstico e reparo concluído</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/images/scanner-rds-toyota-falhas.jpg"
+                        alt="Scanner RDS Technoton em Toyota Hilux diesel — Defeitos 0" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Multimarca: Toyota Hilux</h4>
+                        <p>Scanner RDS Technoton — nenhuma falha encontrada</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/images/scanner-rds-toyota-parametros.jpg"
+                        alt="Análise gráfica de parâmetros de sensor em Toyota Hilux 3.0 Denso" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h4>Análise Gráfica de Sensores</h4>
+                        <p>Leitura em tempo real: acelerador, água, temperatura</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Banner de Confiança (Valores da Empresa) -->
+            <div class="values-banner">
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Honestidade Técnica</h3>
+                    <p>Substituímos apenas os componentes que realmente apresentam falhas nos testes em bancada.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🧪</div>
+                    <h3>Sem Terceirizados</h3>
+                    <p>Toda a calibração de sistemas de injeção comum rail é executada dentro da nossa própria
+                        estrutura.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">⏱️</div>
+                    <h3>Compromisso com Prazo</h3>
+                    <p>Agilidade cirúrgica para colocar o seu veículo de trabalho de volta às rodovias o quanto antes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de FAQ (Perguntas Frequentes) -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="text-center max-w-700">
+                <span class="section-tag">Dúvidas Frequentes</span>
+                <h2 class="section-title">Esclarecimentos Técnicos Importantes</h2>
+                <p class="section-subtitle">
+                    A JC Eletrodiesel acredita que um cliente informado toma decisões melhores. Confira algumas
+                    respostas rápidas de nossos especialistas.
+                </p>
+            </div>
+
+            <!-- Accordion FAQ -->
+            <div class="faq-accordion-wrapper">
+
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>Qual é a diferença real entre o Diesel S-10 e o Diesel S-500? Como isso afeta meu
+                            veículo?</span>
+                        <span class="faq-icon-arrow">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>A principal diferença técnica está no teor de enxofre: o Diesel S-10 possui 10 partes por
+                            milhão (ppm) de enxofre, enquanto o S-500 possui 500 ppm. Motores modernos (fabricados a
+                            partir de 2012 - Proconve P7/Euro 5) <strong>devem utilizar obrigatoriamente o Diesel
+                                S-10</strong>.</p>
+                        <p>O uso de S-500 em motores modernos causa entupimento prematuro dos filtros de partículas
+                            (DPF), contaminação do óleo lubrificante, e sérias avarias nas válvulas injetoras Common
+                            Rail devido à acidez gerada pela combustão do enxofre em excesso. Abasteça sempre conforme o
+                            manual para preservar a vida útil do seu sistema de injeção.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>Como posso identificar que meus bicos injetores ou bomba estão falhando antes que o
+                            veículo pare?</span>
+                        <span class="faq-icon-arrow">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Fique atento a estes sintomas primários:</p>
+                        <ul>
+                            <li>Dificuldade visível para ligar o motor na partida da manhã;</li>
+                            <li>Oscilação de rotação em marcha lenta (motor tremendo muito);</li>
+                            <li>Perda perceptível de força em subidas severas;</li>
+                            <li>Fumaça preta contínua saindo pelo escapamento ao acelerar sob carga;</li>
+                            <li>Aumento injustificado no consumo de combustível por quilômetro rodado.</li>
+                        </ul>
+                        <p>Se notar qualquer um destes sintomas, recomendamos agendar um diagnóstico computadorizado
+                            preventivo imediatamente na JC Eletrodiesel.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>Por que a JC Eletrodiesel consegue entregar serviços de injeção mais rápido que as
+                            concessionárias?</span>
+                        <span class="faq-icon-arrow">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Concessionárias e oficinas de grande porte muitas vezes terceirizam a calibração de bicos e
+                            bombas injetoras para bombistas externos, o que estende o prazo de entrega em dias. </p>
+                        <p>Na <strong>JC Eletrodiesel</strong>, eliminamos os intermediários: temos laboratórios de
+                            injeção próprios equipados com bancadas de calibração eletrônica internas e técnicos
+                            exclusivos dedicados a essa operação. Além disso, nosso almoxarifado mantém um amplo estoque
+                            físico de kits de reparo e bicos originais para aplicação imediata.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <span>Minha empresa possui uma frota de vans e utilitários. Vocês oferecem faturamento
+                            facilitado?</span>
+                        <span class="faq-icon-arrow">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Sim! Possuímos planos de atendimento e condições comerciais estruturadas especificamente para
+                            clientes corporativos (B2B) e frotistas. Oferecemos faturamento quinzenal ou mensal via
+                            boleto bancário após análise cadastral rápida, fornecemos ordem de serviço digital completa
+                            de cada veículo com os laudos das bancadas de testes e fornecemos contratos de manutenção
+                            preventiva com SLAs de prioridade de atendimento.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato & Conversão (Formulário Integrado ao WhatsApp) -->
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <div class="grid-2 align-center">
+                <div class="contact-info-pane">
+                    <span class="section-tag">Fale Conosco</span>
+                    <h2 class="section-title">Estamos prontos para solucionar o problema do seu veículo</h2>
+                    <p class="lead-text">Preencha os campos ao lado para enviar uma solicitação de orçamento detalhada
+                        ou clique no botão direto para falar no WhatsApp com nossos técnicos.</p>
+
+                    <div class="contact-methods">
+                        <div class="method-card">
+                            <span class="method-icon">📍</span>
+                            <div>
+                                <h4>Localização Física</h4>
+                                <p>Estrada do Cobre, 12 - Conjunto Pirajá - Salvador / BA</p>
+                                <a href="https://share.google/EDgtcAoLXDIxOgXH5" target="_blank"
+                                    rel="noopener noreferrer"
+                                    style="color: var(--secondary-blue); text-decoration: underline; margin-top: 5px; display: inline-block;">Ver
+                                    no Google Maps</a>
+                            </div>
+                        </div>
+                        <div class="method-card">
+                            <span class="method-icon">📞</span>
+                            <div>
+                                <h4>Telefone e WhatsApp</h4>
+                                <p>(71) 98741-3376</p>
+                            </div>
+                        </div>
+                        <div class="method-card">
+                            <span class="method-icon">📧</span>
+                            <div>
+                                <h4>E-mail Corporativo</h4>
+                                <p>jceletrodiesel@hotmail.com.br</p>
+                            </div>
+                        </div>
+                        <div class="method-card">
+                            <span class="method-icon">⏰</span>
+                            <div>
+                                <h4>Horário de Funcionamento</h4>
+                                <p>Segunda a Sexta: 08h às 18h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Conversão -->
+                <div class="contact-form-container">
+                    <div class="form-title">
+                        <h3>Solicitar Orçamento de Forma Rápida</h3>
+                        <p>Dados enviados diretamente para nossa equipe técnica de análise</p>
+                    </div>
+                    <form id="leadForm" class="conversion-form">
+                        <div class="form-group">
+                            <label for="formName">Seu Nome / Razão Social:</label>
+                            <input type="text" id="formName" placeholder="Ex: Roberto da Silva / Transportes SA"
+                                required>
+                        </div>
+                        <div class="grid-2 gap-15">
+                            <div class="form-group">
+                                <label for="formPhone">WhatsApp para Retorno:</label>
+                                <input type="tel" id="formPhone" placeholder="Ex: (71) 98741-3376" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formProfile">Perfil do Cliente:</label>
+                                <select id="formProfile" required>
+                                    <option value="particular">Proprietário Individual</option>
+                                    <option value="frotista">Gestor de Frotas / Empresa</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="formVehicle">Modelo do Veículo / Motor Diesel:</label>
+                            <input type="text" id="formVehicle"
+                                placeholder="Ex: HR 2.5, Sprinter 415, VW Constellation 24.280" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="formMessage">Qual sintoma ou serviço você necessita?</label>
+                            <textarea id="formMessage" rows="4"
+                                placeholder="Ex: Veículo falhando com fumaça preta no escape, necessito limpar bicos e calibrar bomba..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full text-center">
+                            🚀 Enviar via WhatsApp Direto
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé Completo com SEO Local -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-column">
+                <img src="./assets/images/logo.jpg" alt="JC Eletrodiesel" class="footer-logo">
+                <p class="footer-desc">
+                    14 anos de tradição, combinando o carinho de uma empresa familiar com a máxima precisão tecnológica
+                    de laboratórios de injeção digital próprios.
+                </p>
+                <div class="social-icons">
+                    <span class="social-circle">FB</span>
+                    <span class="social-circle">IG</span>
+                    <span class="social-circle">YT</span>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#historia">Nossa História</a></li>
+                    <li><a href="#servicos">Serviços Técnicos</a></li>
+                    <li><a href="#frotistas">Área de Frotistas</a></li>
+                    <li><a href="#faq">Dúvidas Técnicas</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Nossos Diferenciais</h3>
+                <ul>
+                    <li>Laboratório de Common Rail próprio</li>
+                    <li>Bancadas eletrônicas computadorizadas</li>
+                    <li>7 mecânicos e técnicos focados</li>
+                    <li>Estoque físico próprio de autopeças</li>
+                    <li>Faturamento B2B personalizado</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>SEO Local & Atendimento</h3>
+                <p>Procurando <strong>oficina mecânica diesel em Salvador</strong>? A JC Eletrodiesel é a sua parceira
+                    especialista em reparos rápidos e diagnósticos eletrônicos eficientes.</p>
+                <p class="local-keywords">Atendemos também frotas comerciais e motoristas individuais de Salvador,
+                    Simões Filho, Camaçari, Lauro de Freitas, Feira de Santana, Candeias e região metropolitana.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 JC ELETRODIESEL - Todos os direitos reservados. CNPJ: 15.212.415/0001-04</p>
+                <p>Desenvolvido com foco em SEO Local e Alta Performance de Conversão.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts do App -->
+    <script src="app.js"></script>
+</body>
+
+</html>
