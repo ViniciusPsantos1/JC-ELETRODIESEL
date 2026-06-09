@@ -106,56 +106,72 @@
     </a>
 
     <!-- Seção Início / Hero Section -->
-    <section id="inicio" class="hero-section" style="background-image: linear-gradient(135deg, rgba(11, 14, 23, 0.95) 30%, rgba(11, 14, 23, 0.7) 100%), url('./assets/images/bancada-bomba-real.jpg');">
+    <section id="inicio" class="hero-section">
+        <!-- Imagem de fundo: logo JC com bombas injetoras -->
+        <div class="hero-bg-logo"></div>
+        <!-- Overlay escuro sobre o fundo -->
+        <div class="hero-overlay"></div>
+
         <div class="container hero-container-inner">
             <div class="hero-content">
-                <span class="badge">
-                    <span class="dot"></span>
-                    Desde 2012 • 14 Anos de Tradição
-                </span>
-                
+
+                <!-- Tag OFICINA ESPECIALIZADA -->
+                <div class="hero-tag">OFICINA ESPECIALIZADA</div>
+
                 <h1 class="hero-title">
-                    JC ELETRODIESEL:<br>
-                    <span class="text-gradient">14 anos de precisão e tecnologia</span> em sistemas diesel
+                    JC<br>Eletrodiesel
                 </h1>
-                
+
                 <p class="hero-subtitle">
-                    De diagnósticos eletrônicos complexos a reparos avançados de injeção em laboratório próprio. Agilidade real para seu utilitário ou frota comercial rodar com máxima eficiência e sem downtime.
+                    Diagnóstico, manutenção e reparo em injeção eletrônica diesel, bomba e bico
+                    injetor, rastreamento de veículos e reparos automotivos.
+                    <span class="hero-tagline">PRECISÃO&nbsp; | &nbsp;DESEMPENHO</span>
                 </p>
 
-                <!-- Diferenciais Rápidos -->
-                <div class="hero-features">
-                    <div class="hero-feature-item">
-                        <span class="feature-icon">🛡️</span>
-                        <span>Honestidade & Transparência</span>
+                <!-- Botões -->
+                <div class="hero-actions">
+                    <a href="https://wa.me/5571987413376?text=Ol%C3%A1!%20Preciso%20de%20um%20diagn%C3%B3stico%20urgente%20no%20meu%20ve%C3%ADculo." class="btn btn-whatsapp-hero" target="_blank" rel="noopener noreferrer">
+                        Chamar no WhatsApp
+                    </a>
+                    <a href="#servicos" class="btn btn-services-hero">Ver serviços</a>
+                </div>
+
+                <!-- Ícones de serviços -->
+                <div class="hero-icons-row">
+                    <div class="hero-icon-item">
+                        <div class="hero-icon-circle">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <span>ELÉTRICA</span>
                     </div>
-                    <div class="hero-feature-item">
-                        <span class="feature-icon">🔬</span>
-                        <span>Laboratórios de Última Geração</span>
+                    <div class="hero-icon-item">
+                        <div class="hero-icon-circle">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span>INJEÇÃO</span>
                     </div>
-                    <div class="hero-feature-item">
-                        <span class="feature-icon">⚡</span>
-                        <span>Rapidez e Agilidade</span>
+                    <div class="hero-icon-item">
+                        <div class="hero-icon-circle">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="3"/><path d="M19.07 4.93A10 10 0 0 0 4.93 19.07M4.93 4.93A10 10 0 0 1 19.07 19.07"/>
+                            </svg>
+                        </div>
+                        <span>MECÂNICA</span>
+                    </div>
+                    <div class="hero-icon-item">
+                        <div class="hero-icon-circle">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>
+                            </svg>
+                        </div>
+                        <span>PRECISÃO</span>
                     </div>
                 </div>
 
-                <div class="hero-actions">
-                    <a href="#contato" class="btn btn-primary">Solicitar Orçamento de Frota</a>
-                    <a href="https://wa.me/5571987413376?text=Ol%C3%A1!%20Preciso%20de%20um%20diagn%C3%B3stico%20urgente%20no%20meu%20ve%C3%ADculo." class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
-                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.863-9.755.002-2.61-1.01-5.063-2.85-6.907C16.645 2.1 14.2 1.082 12.008 1.082c-5.443 0-9.87 4.373-9.873 9.758-.001 1.767.485 3.494 1.408 5.051l-1.015 3.703 3.823-1.002l-.704.462zm11.387-5.464c-.34-.17-2.01-1.002-2.32-1.116-.312-.115-.539-.17-.767.17-.227.34-.879 1.116-1.077 1.343-.199.227-.398.256-.738.086-1.07-.535-1.782-.993-2.484-2.193-.186-.318-.186-.59-.016-.76.153-.153.34-.397.51-.595.17-.198.227-.34.34-.567.113-.227.056-.425-.028-.595-.085-.17-.767-1.87-.992-2.438-.22-.533-.443-.46-.607-.468-.157-.008-.34-.01-.523-.01-.18 0-.476.067-.726.34-.25.272-.953.94-.953 2.293s.988 2.658 1.124 2.842c.136.184 1.944 3.01 4.78 4.127.675.266 1.2.425 1.609.556.68.214 1.298.184 1.787.11.545-.08 2.01-.83 2.293-1.637.283-.807.283-1.498.199-1.638-.085-.14-.312-.225-.653-.395z"/>
-                        </svg>
-                        Falar com Especialista
-                    </a>
-                </div>
-            </div>
-            
-            <div class="hero-image-pane">
-                <div class="badge-floating">
-                    <h3>7</h3>
-                    <p>Funcionários Especialistas</p>
-                </div>
-                <img src="./assets/images/bancada-bomba-real.jpg" alt="Técnico operando bancada de teste de bomba injetora JC Eletrodiesel" class="hero-main-img">
             </div>
         </div>
     </section>
